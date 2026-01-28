@@ -1,0 +1,15 @@
+Feature,Coefficient
+near_airport,626.0342508835915
+post_announcement,565.9845370064696
+corner_plot,98.97356209803617
+kuda_approved,16.662338473105663
+road_width_ft,10.91739542149228
+plot_size_sqy,0.6317082009579567
+months_since_airport_announcement,-0.4266599022157507
+distance_to_school_km,-9.31356206493261
+distance_to_highway_km,-12.567710684589674
+emi_available,-20.905608053544704
+distance_to_railway_station_km,-25.808149132628696
+distance_to_hospital_km,-30.029578676129688
+distance_to_airport_km,-42.6606392198445
+distance_to_city_center_km,-56.51930676234666
